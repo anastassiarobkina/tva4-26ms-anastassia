@@ -1,7 +1,7 @@
 # systemd kasutajateenus. Asukoht serveris: ~/.config/systemd/user/notes.service
 # Käivitamine: systemctl --user daemon-reload && systemctl --user enable --now notes
 [Unit]
-Description=K-TVA4-26MS märkmete API
+Description=K-TVA4-26MS veebileht + API
 
 [Service]
 WorkingDirectory=%h/app
