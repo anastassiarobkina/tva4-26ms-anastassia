@@ -6,7 +6,7 @@ Description=K-TVA4-26MS veebileht + API
 [Service]
 WorkingDirectory=%h/app
 ExecStart=/usr/bin/node server.js
-# Sinu port: serveris käsk  echo $((2000 + $(id -u)))
+# Pane siia õpetajalt saadud port:
 Environment=PORT=3003
 Restart=on-failure
 
